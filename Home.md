@@ -87,7 +87,7 @@ public class RRExceptionHandler {
 
 这是一个Controller里面的业务逻辑示例。
 ```java
- @GetMapping("notToken")
+    @GetMapping("notToken")
     @ApiOperation("忽略Token验证测试")
     public R notToken(){
         try{
